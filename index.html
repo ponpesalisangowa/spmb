@@ -2,27 +2,30 @@
 <html lang="id">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   
-  <title>SPMB</title>
+  <title>SPMB - Pondok Pesantren Al Ihsan Gowa</title>
   <link rel="icon" type="image/png" href="logosma.png">
 
-  <meta property="og:title" content="SPMB">
-  <meta property="og:description" content="Aplikasi Penerimaan Santri Baru">
+  <meta property="og:title" content="SPMB Al Ihsan Gowa">
+  <meta property="og:description" content="Sistem Penerimaan Peserta Didik Baru (TK, SD, SMP, SMA) Pondok Pesantren Al Ihsan Gowa">
   <meta property="og:image" content="https://syamsul4970-sketch.github.io/spmb/logosma.png">
 
   <style>
+    * {
+      box-sizing: border-box;
+    }
     body, html {
       margin: 0;
       padding: 0;
       height: 100%;
       width: 100%;
       overflow: hidden;
+      background-color: #f8fafc;
     }
     iframe {
-      position: absolute;
-      top: 0;
-      left: 0;
+      position: fixed;
+      inset: 0;
       width: 100%;
       height: 100%;
       border: none;
@@ -30,6 +33,12 @@
   </style>
 </head>
 <body>
-  <iframe src="https://script.google.com/macros/s/AKfycbxpUnW9lWRVvY7dGdS-DahJwwqeMmf4CwVhQBoR2lx0e8MLz03_5uCNhxe463S1Iy2r/exec"></iframe>
+  <!-- Pastikan URL /exec di bawah sama dengan URL pada Manage Deployments di Google Apps Script -->
+  <iframe 
+    src="https://script.google.com/macros/s/AKfycbxpUnW9lWRVvY7dGdS-DahJwwqeMmf4CwVhQBoR2lx0e8MLz03_5uCNhxe463S1Iy2r/exec"
+    allow="camera; microphone; clipboard-write; payment; geolocation"
+    allowfullscreen
+    loading="eager">
+  </iframe>
 </body>
 </html>
